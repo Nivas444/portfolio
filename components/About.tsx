@@ -12,7 +12,7 @@ const stats = [
   { value: "8.0", label: "B.Tech CGPA" },
 ];
 
-const techTags = ["Python", "PyTorch", "YOLOv8", "FastAPI", "Edge AI", "Raspberry Pi", "NVIDIA Jetson", "OpenCV"];
+const techTags = ["Python", "PyTorch", "YOLOv8", "FastAPI", "Edge AI", "Raspberry Pi", "LLMs", "RAG", "OpenCV"];
 
 export function About() {
   const ref = useRef(null);
@@ -86,7 +86,7 @@ export function About() {
                 I&apos;m <span className="text-white font-semibold">{personalInfo.name}</span> — an AI Engineer specializing in computer vision, edge AI, and intelligent SaaS architectures. I bridge the gap between complex algorithms and high-throughput production-ready deployments.
               </p>
               <p className="text-white/60 text-[15px] md:text-[17px]">
-                Currently, at SortyX Ventures, I build and deploy multi-agent AI systems, scale high-throughput machine learning backends, and design edge AI computer vision pipelines. My work involves training deep learning models like YOLOv8 and optimizing them for embedded platforms like the NVIDIA Jetson Orin Nano.
+                Currently, at SortyX Ventures, I build and deploy multi-agent AI systems, scale high-throughput machine learning backends, and architect enterprise RAG pipelines and Voice AI agents. My work spans the full stack — from computer vision models to SaaS platforms.
               </p>
               <p className="text-white/60 text-[15px] md:text-[17px]">
                 I don&apos;t just train models in isolation — I build the SaaS products, data pipelines, and hardware integrations that make them operational. My engineering focus is on system efficiency, reliability, and business value.

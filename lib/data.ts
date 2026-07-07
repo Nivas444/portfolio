@@ -17,7 +17,7 @@ export const personalInfo = {
 };
 
 export const summary =
-  "I design and build end-to-end intelligent systems. From training and optimizing deep learning models for NVIDIA Jetson hardware to architecting scalable AI agent workflows and deploying robust B2B SaaS applications, I bridge the gap between advanced AI research and production-grade engineering.";
+  "I design and build end-to-end intelligent systems — from architecting scalable AI agent workflows and enterprise RAG pipelines to deploying robust B2B SaaS platforms. I bridge the gap between advanced AI research and production-grade engineering.";
 
 // ─── Experience ──────────────────────────────────────────────
 export const experiences = [
@@ -31,10 +31,10 @@ export const experiences = [
     current: true,
     bullets: [
       "Architect and build multi-agent AI systems to automate complex document workflows and business operations.",
-      "Design and deploy low-latency computer vision pipelines (YOLOv8) on NVIDIA Jetson Orin Nano for edge real-time inference.",
+      "Design and deploy low-latency computer vision pipelines (YOLOv8) for real-time inference at the edge.",
       "Develop high-performance backends and core machine learning API services for a B2B SaaS platform."
     ],
-    techStack: ["AI Agents", "YOLOv8", "NVIDIA Jetson Orin Nano", "Computer Vision", "SaaS Development", "FastAPI"],
+    techStack: ["AI Agents", "YOLOv8", "Computer Vision", "SaaS Development", "FastAPI", "Python"],
   },
   {
     id: 2,
@@ -56,9 +56,9 @@ export const experiences = [
 export const projects = [
   {
     id: 1,
-    title: "AI-Powered Automated Waste Segregation Bin",
+    title: "AI-Powered Waste Segregation Bin",
     description:
-      "A hardware-software integrated system utilizing computer vision to classify and sort recyclable items automatically. Optimized deep learning models (MobileNetV2) for real-time inference at the edge, integrated with sensor microcontrollers.",
+      "Computer vision system that classifies and sorts recyclable items in real-time using MobileNetV2, deployed on edge hardware with sensor microcontroller integration.",
     techStack: ["Python", "TensorFlow", "MobileNetV2", "OpenCV", "Raspberry Pi"],
     github: "",
     demo: "",
@@ -68,9 +68,69 @@ export const projects = [
   },
   {
     id: 2,
-    title: "XAM.AI – AI Powered Study Buddy",
+    title: "SortyX EcoTracker",
     description:
-      "An intelligent learning platform leveraging generative AI, custom vector search, and explainable AI parameters. Built to personalize study tracks, provide structured concept explanations, and build learner trust with transparent reasoning.",
+      "SaaS platform for real-time smart bin monitoring, fill-level tracking, and waste analytics. Centralizes route management, customer onboarding, and operational reporting.",
+    techStack: ["React.js", "FastAPI", "PostgreSQL", "Python", "IoT", "REST APIs"],
+    github: "",
+    demo: "",
+    featured: true,
+    gradient: "from-emerald-500/20 to-green-600/20",
+    icon: "chart",
+  },
+  {
+    id: 3,
+    title: "Enterprise RAG Chatbot",
+    description:
+      "LLM-powered chatbot that answers domain-specific queries from company documents using RAG — with vector embeddings, semantic search, and context-aware response generation.",
+    techStack: ["Python", "FastAPI", "ChromaDB", "Qdrant", "Gemini Embeddings", "LLMs", "RAG"],
+    github: "",
+    demo: "",
+    featured: true,
+    gradient: "from-violet-500/20 to-purple-600/20",
+    icon: "brain",
+  },
+  {
+    id: 4,
+    title: "AI Receptionist & Voice Agent",
+    description:
+      "AI voice agent that automates customer call handling, lead capture, and appointment scheduling — integrated with Google Calendar and cloud APIs for real-time workflow automation.",
+    techStack: ["Voice AI", "FastAPI", "Supabase", "Webhooks", "REST APIs", "Google Calendar"],
+    github: "",
+    demo: "",
+    featured: true,
+    gradient: "from-sky-500/20 to-blue-600/20",
+    icon: "phone",
+  },
+  {
+    id: 5,
+    title: "Email Automation Platform",
+    description:
+      "Platform for managing outreach campaigns, contact lists, and engagement analytics. Features automated delivery workflows and open-rate tracking via a centralized dashboard.",
+    techStack: ["React.js", "FastAPI", "PostgreSQL", "Email APIs", "SMTP", "REST APIs"],
+    github: "",
+    demo: "",
+    featured: true,
+    gradient: "from-amber-500/20 to-orange-600/20",
+    icon: "mail",
+  },
+  {
+    id: 6,
+    title: "AI Recruitment Pipeline",
+    description:
+      "End-to-end recruitment automation that processes candidate applications, manages documents, and syncs applicant data to Google Drive and Sheets with automated ingestion workflows.",
+    techStack: ["Python", "FastAPI", "Google Drive API", "Google Sheets API", "Jinja2", "Uvicorn"],
+    github: "",
+    demo: "",
+    featured: true,
+    gradient: "from-rose-500/20 to-pink-600/20",
+    icon: "users",
+  },
+  {
+    id: 7,
+    title: "XAM.AI – AI Study Buddy",
+    description:
+      "Generative AI learning platform that personalizes study tracks, delivers structured concept explanations, and uses vector search for transparent, explainable answers.",
     techStack: ["Python", "FastAPI", "React.js", "AI APIs"],
     github: "https://github.com/Nivas444/XAM.AI-Project",
     demo: "https://xam-ai-project.vercel.app/",
@@ -79,11 +139,11 @@ export const projects = [
     icon: "book",
   },
   {
-    id: 3,
-    title: "Decision-Driven Customer Retention System",
+    id: 8,
+    title: "Customer Retention System",
     description:
-      "An end-to-end machine learning microservice that predicts customer churn and evaluates financial retention interventions. Designed business-centric risk dashboards and integrated automated decision rules via FastAPI.",
-    techStack: ["Python", "FastAPI", "Scikit-Learn", "Pandas", "Seaborn", "REST APIs", "Uvicorn"],
+      "ML microservice that predicts customer churn and evaluates retention interventions. Delivers risk dashboards and automated decision logic via a FastAPI backend.",
+    techStack: ["Python", "FastAPI", "Scikit-Learn", "Pandas", "Seaborn", "REST APIs"],
     github: "https://github.com/Nivas444/decision_driven_retention_ml",
     demo: "",
     featured: true,
@@ -107,7 +167,8 @@ export const skillGroups = [
       "TensorFlow",
       "YOLOv8",
       "AI Agents",
-      "LLMs & RAG",
+      "LLMs",
+      "RAG",
       "Generative AI",
       "Prompt Engineering",
       "Computer Vision",
@@ -116,6 +177,8 @@ export const skillGroups = [
       "NumPy",
       "Model Quantization",
       "Deep Learning",
+      "Vector Databases",
+      "Semantic Search",
     ],
   },
   {
@@ -132,12 +195,12 @@ export const skillGroups = [
     category: "Edge AI & IoT",
     icon: "layers",
     skills: [
-      "NVIDIA Jetson Orin Nano",
       "Raspberry Pi",
       "Edge AI Deployment",
       "MQTT / IoT Protocols",
       "Sensor Integration",
       "Real-time Inference",
+      "IoT Platforms",
     ],
   },
   {

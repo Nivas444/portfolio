@@ -97,7 +97,7 @@ export function CircuitBackground() {
         <path d="M598 196 H606 M598 204 H606 M598 212 H606" stroke="rgba(255,255,255,0.2)" strokeWidth="1" fill="none" />
 
         <rect x="835" y="336" width="70" height="28" rx="3" stroke="rgba(255,255,255,0.18)" strokeWidth="1" fill="rgba(255,255,255,0.03)" />
-        <text x="870" y="354" textAnchor="middle" fontSize="7" fill="rgba(255,255,255,0.25)" fontFamily="JetBrains Mono, monospace">JETSON</text>
+        <text x="870" y="354" textAnchor="middle" fontSize="7" fill="rgba(255,255,255,0.25)" fontFamily="JetBrains Mono, monospace">RAG</text>
         <path d="M835 344 H826 M835 352 H826 M835 360 H826" stroke="rgba(255,255,255,0.18)" strokeWidth="1" fill="none" />
         <path d="M905 344 H914 M905 352 H914 M905 360 H914" stroke="rgba(255,255,255,0.18)" strokeWidth="1" fill="none" />
 

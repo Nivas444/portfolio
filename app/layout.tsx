@@ -16,16 +16,16 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nivas M | AI Engineer & Edge AI Specialist",
+  title: "Nivas M | AI Engineer & SaaS Builder",
   description:
-    "Portfolio of Nivas M — AI Engineer specializing in computer vision, edge AI (NVIDIA Jetson, Raspberry Pi), YOLOv8, AI agents, and production SaaS platforms.",
-  keywords: ["Nivas M", "AI Engineer", "Computer Vision", "Edge AI", "YOLOv8", "NVIDIA Jetson", "FastAPI", "AI Agents", "SaaS", "Portfolio"],
+    "Portfolio of Nivas M — AI Engineer specializing in computer vision, RAG pipelines, LLMs, Voice AI, AI agents, and production B2B SaaS platforms.",
+  keywords: ["Nivas M", "AI Engineer", "Computer Vision", "RAG", "LLMs", "Voice AI", "YOLOv8", "FastAPI", "AI Agents", "SaaS", "Portfolio"],
   authors: [{ name: "Nivas M", url: "https://github.com/Nivas7" }],
   creator: "Nivas M",
   openGraph: {
     type: "website",
-    title: "Nivas M | AI Engineer & Edge AI Specialist",
-    description: "AI engineer building real-world computer vision, edge AI, and B2B SaaS solutions.",
+    title: "Nivas M | AI Engineer & SaaS Builder",
+    description: "AI engineer building real-world RAG pipelines, LLM agents, voice AI, and B2B SaaS solutions.",
     siteName: "Nivas M Portfolio",
   },
   twitter: {
