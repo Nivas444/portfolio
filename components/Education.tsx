@@ -58,6 +58,12 @@ export function Education() {
                 <div className="w-16 h-px bg-white/12 mb-4" />
                 <div className="flex items-center justify-center gap-3">
                   <span className="mono text-xs tracking-wider text-white/40 uppercase">{edu.period}</span>
+                  {edu.cgpa && (
+                    <>
+                      <span className="text-white/20">·</span>
+                      <span className="mono text-xs tracking-wider text-white/60 uppercase">CGPA: {edu.cgpa}</span>
+                    </>
+                  )}
                 </div>
               </motion.div>
             ))}

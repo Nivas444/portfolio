@@ -4,9 +4,9 @@
 
 export const personalInfo = {
   name: "Nivas M",
-  title: "AI Engineer | Computer Vision & Edge AI Specialist",
+  title: "AI/ML Engineer | Computer Vision, Gen AI & RAG",
   subTitle:
-    "AI Engineer architecting production-grade AI agents, high-performance B2B SaaS platforms, and low-latency computer vision pipelines deployed at the edge.",
+    "AI/ML Engineer building computer vision, generative AI, voice automation, and RAG solutions — with production-oriented APIs, optimized inference, and edge deployment.",
   email: "nivasm0402@gmail.com",
   phone: "+91 9361963564",
   linkedin: "https://www.linkedin.com/in/nivas040205/",
@@ -17,38 +17,40 @@ export const personalInfo = {
 };
 
 export const summary =
-  "I design and build end-to-end intelligent systems — from architecting scalable AI agent workflows and enterprise RAG pipelines to deploying robust B2B SaaS platforms. I bridge the gap between advanced AI research and production-grade engineering.";
+  "AI/ML Engineer with internship and startup experience building computer vision, generative AI, voice automation, and retrieval-augmented generation (RAG) solutions. Skilled in developing production-oriented APIs, optimizing inference, and translating business needs into measurable AI outcomes.";
 
 // ─── Experience ──────────────────────────────────────────────
 export const experiences = [
   {
     id: 1,
-    role: "AI Engineer",
+    role: "AI Engineer Intern",
     company: "SortyX Ventures Private Limited",
     location: "Chennai",
-    period: "Mar 2026 – Present",
+    period: "Mar – Sep 2026",
     type: "On-site",
     current: true,
     bullets: [
-      "Architect and build multi-agent AI systems to automate complex document workflows and business operations.",
-      "Design and deploy low-latency computer vision pipelines (YOLOv8) for real-time inference at the edge.",
-      "Develop high-performance backends and core machine learning API services for a B2B SaaS platform."
+      "Developed AI applications involving RAG, voice automation, and SaaS using Python, FastAPI, LLMs, and vector databases.",
+      "Built a RAG chatbot using Gemini, Qdrant, hybrid search, and OCR to process documents containing text, images, and tables.",
+      "Developed a voice-based reservation agent using Voice AI and Gemini, supporting bookings, rescheduling, and cancellations.",
+      "Built an AI waste-segregation system using YOLOv8n, MobileNetV2, and IoT, achieving 91% mAP.",
+      "Contributed to customer-service automation and waste-management solutions through backend integration and application development.",
     ],
-    techStack: ["AI Agents", "YOLOv8", "Computer Vision", "SaaS Development", "FastAPI", "Python"],
+    techStack: ["Python", "FastAPI", "LLMs", "RAG", "Gemini", "Qdrant", "Voice AI", "YOLOv8n", "MobileNetV2", "IoT"],
   },
   {
     id: 2,
     role: "Machine Learning Intern",
     company: "TechPower Solutions",
     location: "Chennai",
-    period: "Jun 2025",
+    period: "Jun – Jul 2025",
     type: "On-site",
     current: false,
     bullets: [
-      "Engineered predictive machine learning models (Random Forest) to analyze historical datasets and forecast risk metrics.",
-      "Constructed automated data preprocessing pipelines and deployed a low-latency Flask API endpoint for real-time inference."
+      "Engineered an end-to-end sports injury risk prediction model using Random Forest, implementing custom feature engineering on athlete biometric and workload datasets.",
+      "Shipped a responsive Flask web interface allowing coaches to input real-time player metrics and receive instant injury risk probability scores.",
     ],
-    techStack: ["Random Forest", "Pandas", "Scikit-Learn", "Flask", "Python"],
+    techStack: ["Random Forest", "Feature Engineering", "Scikit-learn", "Flask", "Python"],
   },
 ];
 
@@ -56,34 +58,10 @@ export const experiences = [
 export const projects = [
   {
     id: 1,
-    title: "AI-Powered Waste Segregation Bin",
-    description:
-      "Computer vision system that classifies and sorts recyclable items in real-time using MobileNetV2, deployed on edge hardware with sensor microcontroller integration.",
-    techStack: ["Python", "TensorFlow", "MobileNetV2", "OpenCV", "Raspberry Pi"],
-    github: "",
-    demo: "",
-    featured: true,
-    gradient: "from-cyan-500/20 to-blue-600/20",
-    icon: "trash",
-  },
-  {
-    id: 2,
-    title: "SortyX EcoTracker",
-    description:
-      "SaaS platform for real-time smart bin monitoring, fill-level tracking, and waste analytics. Centralizes route management, customer onboarding, and operational reporting.",
-    techStack: ["React.js", "FastAPI", "PostgreSQL", "Python", "IoT", "REST APIs"],
-    github: "",
-    demo: "",
-    featured: true,
-    gradient: "from-emerald-500/20 to-green-600/20",
-    icon: "chart",
-  },
-  {
-    id: 3,
     title: "Enterprise RAG Chatbot",
     description:
-      "LLM-powered chatbot that answers domain-specific queries from company documents using RAG — with vector embeddings, semantic search, and context-aware response generation.",
-    techStack: ["Python", "FastAPI", "ChromaDB", "Qdrant", "Gemini Embeddings", "LLMs", "RAG"],
+      "Enterprise knowledge assistant using RAG, OCR extraction, and Qdrant hybrid search with Gemini to query 100+ documents containing text, images, and tables in under 2 seconds.",
+    techStack: ["Python", "FastAPI", "LLMs", "RAG", "Embeddings", "Qdrant", "Vector Search"],
     github: "",
     demo: "",
     featured: true,
@@ -91,11 +69,11 @@ export const projects = [
     icon: "brain",
   },
   {
-    id: 4,
-    title: "AI Receptionist & Voice Agent",
+    id: 2,
+    title: "AI Receptionist & Reservation Agent",
     description:
-      "AI voice agent that automates customer call handling, lead capture, and appointment scheduling — integrated with Google Calendar and cloud APIs for real-time workflow automation.",
-    techStack: ["Voice AI", "FastAPI", "Supabase", "Webhooks", "REST APIs", "Google Calendar"],
+      "Voice agent prototype automating clinic & hotel bookings using Vapi, TeleNow, ElevenLabs STT/TTS, and Gemini — with conflict-free availability checks and calendar sync.",
+    techStack: ["Python", "LLMs", "FastAPI", "REST APIs", "Voice AI", "Calendar API"],
     github: "",
     demo: "",
     featured: true,
@@ -103,7 +81,43 @@ export const projects = [
     icon: "phone",
   },
   {
+    id: 3,
+    title: "SortyX EcoTracker",
+    description:
+      "SaaS smart waste monitoring platform tracking bin fill levels and collection routes — built with FastAPI, MQTT for IoT device communication, Supabase, and Maps API.",
+    techStack: ["Python", "FastAPI", "MQTT", "IoT", "REST APIs", "SQL", "JavaScript"],
+    github: "",
+    demo: "",
+    featured: true,
+    gradient: "from-emerald-500/20 to-green-600/20",
+    icon: "chart",
+  },
+  {
+    id: 4,
+    title: "XAM.AI – AI Study Buddy",
+    description:
+      "AI learning assistant delivering personalized study paths, vector-based citation-backed answers, and revision tracking — designed for 1,000+ students with a 25% completion boost.",
+    techStack: ["Python", "Generative AI", "LLMs", "Embeddings", "Vector Search", "REST APIs"],
+    github: "https://github.com/Nivas444/XAM.AI-Project",
+    demo: "https://xam-ai-project.vercel.app/",
+    featured: true,
+    gradient: "from-violet-500/20 to-purple-600/20",
+    icon: "book",
+  },
+  {
     id: 5,
+    title: "AI-Powered Waste Segregation Bin",
+    description:
+      "Real-time computer vision waste-segregation system built with YOLOv8n, MobileNetV2, and IoT edge hardware, achieving 91% mAP for automated recyclable sorting.",
+    techStack: ["Python", "YOLOv8n", "MobileNetV2", "OpenCV", "IoT"],
+    github: "",
+    demo: "",
+    featured: true,
+    gradient: "from-cyan-500/20 to-blue-600/20",
+    icon: "trash",
+  },
+  {
+    id: 6,
     title: "Email Automation Platform",
     description:
       "Platform for managing outreach campaigns, contact lists, and engagement analytics. Features automated delivery workflows and open-rate tracking via a centralized dashboard.",
@@ -115,7 +129,7 @@ export const projects = [
     icon: "mail",
   },
   {
-    id: 6,
+    id: 7,
     title: "AI Recruitment Pipeline",
     description:
       "End-to-end recruitment automation that processes candidate applications, manages documents, and syncs applicant data to Google Drive and Sheets with automated ingestion workflows.",
@@ -125,18 +139,6 @@ export const projects = [
     featured: true,
     gradient: "from-rose-500/20 to-pink-600/20",
     icon: "users",
-  },
-  {
-    id: 7,
-    title: "XAM.AI – AI Study Buddy",
-    description:
-      "Generative AI learning platform that personalizes study tracks, delivers structured concept explanations, and uses vector search for transparent, explainable answers.",
-    techStack: ["Python", "FastAPI", "React.js", "AI APIs"],
-    github: "https://github.com/Nivas444/XAM.AI-Project",
-    demo: "https://xam-ai-project.vercel.app/",
-    featured: true,
-    gradient: "from-violet-500/20 to-purple-600/20",
-    icon: "book",
   },
   {
     id: 8,
@@ -155,58 +157,65 @@ export const projects = [
 // ─── Skills ──────────────────────────────────────────────────
 export const skillGroups = [
   {
-    category: "Languages & Core",
+    category: "Programming",
     icon: "code",
-    skills: ["Python", "SQL", "TypeScript", "JavaScript", "HTML/CSS"],
+    skills: ["Python", "SQL", "JavaScript", "TypeScript", "HTML/CSS"],
   },
   {
-    category: "AI & Machine Learning",
+    category: "AI & ML",
     icon: "cpu",
     skills: [
-      "PyTorch",
-      "TensorFlow",
-      "YOLOv8",
-      "AI Agents",
-      "LLMs",
-      "RAG",
-      "Generative AI",
-      "Prompt Engineering",
-      "Computer Vision",
-      "OpenCV",
       "Scikit-learn",
       "NumPy",
-      "Model Quantization",
+      "TensorFlow",
+      "PyTorch",
+      "Keras",
+      "CNN",
+      "RNN",
+      "Sequence Modeling",
       "Deep Learning",
-      "Vector Databases",
-      "Semantic Search",
     ],
   },
   {
-    category: "Web Technologies",
-    icon: "code",
-    skills: ["React.js", "Next.js", "Tailwind CSS", "Node.js", "REST APIs", "Vercel"],
+    category: "Computer Vision & Gen AI",
+    icon: "layers",
+    skills: [
+      "OpenCV",
+      "YOLOv8",
+      "MobileNetV2",
+      "LLMs",
+      "RAG",
+      "Prompt Engineering",
+      "Vector Search",
+      "Generative AI",
+      "Voice AI",
+    ],
   },
   {
-    category: "Backend & SaaS",
+    category: "Backend & Deployment",
     icon: "server",
-    skills: ["FastAPI", "Flask", "SaaS Architecture", "Docker", "Git", "Uvicorn"],
+    skills: ["FastAPI", "Git", "REST APIs", "Qdrant", "Uvicorn", "Docker", "Flask", "Supabase"],
   },
   {
     category: "Edge AI & IoT",
-    icon: "layers",
+    icon: "code",
     skills: [
-      "Raspberry Pi",
-      "Edge AI Deployment",
+      "Edge Deployment",
       "MQTT / IoT Protocols",
+      "Raspberry Pi",
       "Sensor Integration",
       "Real-time Inference",
-      "IoT Platforms",
     ],
   },
   {
-    category: "Fundamentals",
+    category: "Foundations",
     icon: "brain",
-    skills: ["Data Structures & Algorithms", "System Design", "Database Normalization"],
+    skills: [
+      "Data Structures & Algorithms",
+      "System Design",
+      "Model Evaluation",
+      "Inference Optimization",
+    ],
   },
 ];
 
@@ -216,16 +225,17 @@ export const education = [
     degree: "B.Tech., Artificial Intelligence & Data Science",
     institution: "Dhanalakshmi Srinivasan Engineering College, Perambalur",
     period: "2022 – 2026",
+    cgpa: "8.3",
   },
 ];
 
 // ─── Certifications ──────────────────────────────────────────
 export const certifications = [
   {
-    title: "Introduction to Machine Learning",
-    issuer: "NPTEL (IIT)",
-    date: "Nov 2024",
-    badge: "award",
+    title: "Convolutional Neural Networks",
+    issuer: "DeepLearning.AI, Coursera",
+    date: "Aug 2025",
+    badge: "eye",
   },
   {
     title: "Neural Networks and Deep Learning",
@@ -234,9 +244,9 @@ export const certifications = [
     badge: "cpu",
   },
   {
-    title: "Convolutional Neural Networks",
-    issuer: "DeepLearning.AI, Coursera",
-    date: "Aug 2025",
-    badge: "eye",
+    title: "Introduction to Machine Learning",
+    issuer: "NPTEL (IIT)",
+    date: "Nov 2024",
+    badge: "award",
   },
 ];

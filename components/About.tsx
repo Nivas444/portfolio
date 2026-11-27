@@ -7,12 +7,12 @@ import { personalInfo } from "@/lib/data";
 
 const stats = [
   { value: "5+", label: "Core AI Frameworks" },
-  { value: "3+", label: "Systems Deployed" },
+  { value: "4+", label: "Systems Deployed" },
   { value: "3", label: "Certifications" },
-  { value: "8.0", label: "B.Tech CGPA" },
+  { value: "8.3", label: "B.Tech CGPA" },
 ];
 
-const techTags = ["Python", "PyTorch", "YOLOv8", "FastAPI", "Edge AI", "Raspberry Pi", "LLMs", "RAG", "OpenCV"];
+const techTags = ["Python", "PyTorch", "TensorFlow", "YOLOv8", "FastAPI", "Docker", "Qdrant", "LLMs", "RAG"];
 
 export function About() {
   const ref = useRef(null);
@@ -83,13 +83,13 @@ export function About() {
               className="space-y-6 text-white/80 text-base md:text-lg leading-relaxed max-w-3xl mb-16"
             >
               <p>
-                I&apos;m <span className="text-white font-semibold">{personalInfo.name}</span> — an AI Engineer specializing in computer vision, edge AI, and intelligent SaaS architectures. I bridge the gap between complex algorithms and high-throughput production-ready deployments.
+                I&apos;m <span className="text-white font-semibold">{personalInfo.name}</span> — an AI/ML Engineer with internship and startup experience building computer vision, generative AI, voice automation, and retrieval-augmented generation (RAG) solutions.
               </p>
               <p className="text-white/60 text-[15px] md:text-[17px]">
-                Currently, at SortyX Ventures, I build and deploy multi-agent AI systems, scale high-throughput machine learning backends, and architect enterprise RAG pipelines and Voice AI agents. My work spans the full stack — from computer vision models to SaaS platforms.
+                At SortyX Ventures and TechPower Solutions, I built enterprise RAG chatbots with Gemini and Qdrant, voice-based reservation agents, YOLOv8n/MobileNetV2 waste-segregation systems (91% mAP), and real-time sports injury risk prediction APIs.
               </p>
               <p className="text-white/60 text-[15px] md:text-[17px]">
-                I don&apos;t just train models in isolation — I build the SaaS products, data pipelines, and hardware integrations that make them operational. My engineering focus is on system efficiency, reliability, and business value.
+                I focus on developing production-oriented APIs, optimizing model inference, and deploying across cloud and edge hardware to translate business needs into measurable AI outcomes.
               </p>
             </motion.div>
 

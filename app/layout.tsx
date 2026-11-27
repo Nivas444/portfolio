@@ -16,22 +16,22 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nivas M | AI Engineer & SaaS Builder",
+  title: "Nivas M | AI/ML Engineer",
   description:
-    "Portfolio of Nivas M — AI Engineer specializing in computer vision, RAG pipelines, LLMs, Voice AI, AI agents, and production B2B SaaS platforms.",
-  keywords: ["Nivas M", "AI Engineer", "Computer Vision", "RAG", "LLMs", "Voice AI", "YOLOv8", "FastAPI", "AI Agents", "SaaS", "Portfolio"],
-  authors: [{ name: "Nivas M", url: "https://github.com/Nivas7" }],
+    "Portfolio of Nivas M — AI/ML Engineer specializing in computer vision, generative AI, voice automation, RAG pipelines, FastAPI backends, and edge deployment.",
+  keywords: ["Nivas M", "AI/ML Engineer", "Computer Vision", "RAG", "LLMs", "Voice AI", "YOLOv8", "FastAPI", "Qdrant", "Docker", "Portfolio"],
+  authors: [{ name: "Nivas M", url: "https://github.com/Nivas444" }],
   creator: "Nivas M",
   openGraph: {
     type: "website",
-    title: "Nivas M | AI Engineer & SaaS Builder",
-    description: "AI engineer building real-world RAG pipelines, LLM agents, voice AI, and B2B SaaS solutions.",
+    title: "Nivas M | AI/ML Engineer",
+    description: "AI/ML Engineer building computer vision, generative AI, voice automation, and RAG solutions.",
     siteName: "Nivas M Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nivas M | AI Engineer",
-    description: "AI engineer · Computer Vision · Edge AI",
+    title: "Nivas M | AI/ML Engineer",
+    description: "AI/ML Engineer · Computer Vision · Gen AI · RAG",
   },
 };
 

@@ -78,7 +78,7 @@ export function Hero() {
             >
               <div className="w-8 h-px bg-white/20" />
               <span className="mono text-sm tracking-[0.25em] text-white/70 uppercase">
-                AI Engineer · Computer Vision · Edge AI
+                AI/ML Engineer · Computer Vision · Gen AI
               </span>
               <div className="w-8 h-px bg-white/20" />
             </motion.div>
@@ -157,7 +157,7 @@ export function Hero() {
           >
             {[
               { n: "2", label: "Industry Internships" },
-              { n: "3", label: "Selected Projects" },
+              { n: "8", label: "Selected Projects" },
               { n: "3", label: "Certifications" },
             ].map((s) => (
               <div key={s.label} className="text-right">
